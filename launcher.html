@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultra-Pro Hardcore Focus Launcher</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #1a1a1a;
+    color: #ff4c4c;
+    font-family: 'Arial Black', sans-serif;
+    text-align: center;
+  }
+  h1 { font-size: 3em; margin-bottom: 20px; }
+  p { font-size: 1.2em; }
+</style>
+</head>
+<body>
+<div>
+  <h1>🚀 Launching Your Focus</h1>
+  <p>If nothing happens automatically, click the link below:</p>
+  <p><a id="localLink" href="http://localhost:4872/redirect.html" style="color:#ff4c4c; font-weight:bold;">Open Local Focus Page</a></p>
+</div>
+
+<script>
+  // Try redirecting to your local server automatically
+  window.onload = function() {
+    try {
+      window.location.href = "http://localhost:4872/redirect.html";
+    } catch (e) {
+      console.log("Redirect failed, use the link manually.");
+    }
+  };
+</script>
+</body>
+</html>
